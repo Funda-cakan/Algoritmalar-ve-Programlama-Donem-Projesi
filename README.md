@@ -35,7 +35,7 @@ Program acildiginda muhendis adi/soyadi ve sicil numarasi alindiktan sonra 0-9 a
 
 ## Teknik Olarak Kullanilan Ozellikler
 * Dinamik bellek yonetimi (`malloc` ve `free`)
-* Pointer aritmetigi ve kosullu atama (`ternary` operator) kullanims
+* Pointer aritmetigi ve kosullu atama (`ternary` operator) kullanimi.
 * Menu ve girdi dogrulama / hata kontrolu
 
 ## Derleme ve calistirma
