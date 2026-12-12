@@ -1,4 +1,4 @@
-# Isil Deneyler Similasyonu
+# Isil Deneyler Simulasyonu
 
 Bu proje, C programlama dili kullanalarak gelistirilmis konsol tabanli bir **Isil Deneyler Simulasyonu** uygulamasidir. Program; farkli malzemelerin fiziksel ozelliklerini kullanarak 8 malzeme uzerinden isi ve genlesme hesaplamalari yapar, sonuclari tutanak biciminde sunar ve en yuksek/en dusuk degerleri raporlar.
 
