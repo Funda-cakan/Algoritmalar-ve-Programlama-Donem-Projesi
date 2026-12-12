@@ -1,5 +1,3 @@
-# Algoritmalar-ve-Programlama-Donem-Projesi
-[main.c](https://github.com/user-attachments/files/36256429/main.c)
 # Isil Deneyler Similasyonu
 
 Bu proje, C programlama dili kullanalarak gelistirilmis konsol tabanli bir **Isil Deneyler Simulasyonu** uygulamasidir. Program; farkli malzemelerin fiziksel ozelliklerini kullanarak 8 malzeme uzerinden isi ve genlesme hesaplamalari yapar, sonuclari tutanak biciminde sunar ve en yuksek/en dusuk degerleri raporlar.
